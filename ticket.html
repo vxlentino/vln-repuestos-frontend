@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket - VLNRepuestos</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙️</text></svg>">
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Librería jsPDF para descargar el ticket en PDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">
+            <span class="logo">⚙️</span>
+            <div>
+                <h1>VLNRepuestos</h1>
+                <small>Alumnos: Valentino Carrazana & [Nombre Compañero]</small>
+            </div>
+        </div>
+        <nav class="nav-links">
+            <button id="btn-theme" class="btn btn-secondary">☀️ Claro</button>
+            <a href="http://localhost:3000/login" class="btn btn-secondary">🔐 Admin</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="ticket-box">
+            <div style="text-align: center;">
+                <h2>⚙️ VLNRepuestos</h2>
+                <p style="color: var(--muted);">Comprobante de compra #<span id="t-id"></span></p>
+            </div>
+
+            <div>
+                <p><strong>Cliente:</strong> <span id="t-cliente"></span></p>
+                <p><strong>Fecha:</strong> <span id="t-fecha"></span></p>
+            </div>
+
+            <table class="ticket-table">
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Cant.</th>
+                        <th>Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody id="t-items"></tbody>
+            </table>
+
+            <p class="ticket-total">Total: $<span id="t-total"></span></p>
+
+            <div class="ticket-actions">
+                <button id="btn-pdf" class="btn btn-secondary">📄 Descargar PDF</button>
+                <button id="btn-salir" class="btn btn-primary">Salir / Nueva Compra</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>VLNRepuestos © 2026 · Programación III - UTN FRA · Valentino Carrazana & [Nombre Compañero]</p>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/ticket.js"></script>
+</body>
+</html>

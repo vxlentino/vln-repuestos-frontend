@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenida - VLNRepuestos</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙️</text></svg>">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">
+            <span class="logo">⚙️</span>
+            <div>
+                <h1>VLNRepuestos</h1>
+                <small>Autoservicio · Alumnos: Valentino Carrazana Falcone</small>
+            </div>
+        </div>
+        <nav class="nav-links">
+            <button id="btn-theme" class="btn btn-secondary">☀️ Claro</button>
+            <a href="http://localhost:3000/login" class="btn btn-secondary">🔐 Admin</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>¡Bienvenido a VLNRepuestos!</h2>
+            <p>Ingresá tu nombre para comenzar tu pedido en el tótem.</p>
+            <form id="welcome-form" style="display:flex; flex-direction:column; gap:1rem;">
+                <input type="text" id="nombre-cliente" placeholder="Tu nombre..." required minlength="2">
+                <button type="submit" class="btn btn-primary">Continuar →</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>VLNRepuestos © 2026 · Programación III - UTN FRA · Valentino Carrazana & [Nombre Compañero]</p>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script>
+        // Si ya había un nombre cargado, lo mostramos
+        const inputNombre = document.getElementById('nombre-cliente');
+        inputNombre.value = getCliente();
+
+        document.getElementById('welcome-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const nombre = inputNombre.value.trim();
+            if (!nombre) return;
+            localStorage.setItem('vln_cliente', nombre);
+            window.location.href = 'productos.html';
+        });
+    </script>
+</body>
+</html>

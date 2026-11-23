@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - VLNRepuestos</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙️</text></svg>">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">
+            <span class="logo">⚙️</span>
+            <div>
+                <h1>VLNRepuestos</h1>
+                <small>Alumnos: Valentino Carrazana Falcone</small>
+            </div>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html" class="btn btn-secondary">Inicio</a>
+            <a href="carrito.html" class="btn btn-primary">
+                🛒 Carrito <span id="cart-count" class="badge-count">0</span>
+            </a>
+            <button id="btn-theme" class="btn btn-secondary">☀️ Claro</button>
+            <a href="http://localhost:3000/login" class="btn btn-secondary">🔐 Admin</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div style="margin-bottom: 1.5rem;">
+            <h2 id="saludo-cliente">Hola</h2>
+            <p style="color: var(--muted);">Elegí una categoría y agregá productos a tu pedido.</p>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-btn active" data-cat="repuestos">🔧 Repuestos</button>
+            <button class="tab-btn" data-cat="accesorios">🚘 Accesorios</button>
+        </div>
+
+        <div id="productos-container" class="products-grid">
+            <p>Cargando productos...</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>VLNRepuestos © 2026 · Programación III - UTN FRA · Valentino Carrazana & [Nombre Compañero]</p>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/productos.js"></script>
+</body>
+</html>

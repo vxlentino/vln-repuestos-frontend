@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - VLNRepuestos</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙️</text></svg>">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">
+            <span class="logo">⚙️</span>
+            <div>
+                <h1>VLNRepuestos</h1>
+                <small>Alumnos: Valentino Carrazana & [Nombre Compañero]</small>
+            </div>
+        </div>
+        <nav class="nav-links">
+            <a href="productos.html" class="btn btn-secondary">← Seguir comprando</a>
+            <button id="btn-theme" class="btn btn-secondary">☀️ Claro</button>
+            <a href="http://localhost:3000/login" class="btn btn-secondary">🔐 Admin</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 style="margin-bottom: 1.25rem;">Tu Carrito</h2>
+        <div id="cart-list" class="cart-list"></div>
+
+        <div id="cart-summary" class="cart-summary hidden">
+            <div>
+                <small style="color: var(--muted);">Total a pagar</small>
+                <p id="cart-total" class="price" style="font-size: 1.5rem;">$0</p>
+            </div>
+            <button id="btn-finalizar" class="btn btn-primary">Finalizar Compra ✓</button>
+        </div>
+    </main>
+
+    <!-- Modal de confirmación de compra -->
+    <div id="confirm-modal" class="modal hidden">
+        <div class="modal-content">
+            <h3>Confirmar compra</h3>
+            <p id="modal-summary-text"></p>
+            <div class="modal-actions">
+                <button id="modal-cancel" class="btn btn-secondary">Cancelar</button>
+                <button id="modal-confirm" class="btn btn-success">Confirmar</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>VLNRepuestos © 2026 · Programación III - UTN FRA · Valentino Carrazana & [Nombre Compañero]</p>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/carrito.js"></script>
+</body>
+</html>
