@@ -3,7 +3,7 @@ requireCliente();
 let todosLosProductos = [];
 let categoriaActual = 'repuestos';
 
-document.getElementById('saludo-cliente').textContent = `Hola, ${getCliente()} 👋`;
+document.getElementById('saludo-cliente').textContent = `Pedido de ${getCliente()}`;
 
 // Cambio de categoría con los botones
 document.querySelectorAll('.tab-btn').forEach(btn => {

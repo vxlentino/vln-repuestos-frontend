@@ -3,35 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ticket - VLNRepuestos</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙️</text></svg>">
+    <title>Comprobante - VLNRepuestos</title>
     <link rel="stylesheet" href="css/styles.css">
-    <!-- Librería jsPDF para descargar el ticket en PDF -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 </head>
 <body>
     <header class="navbar">
         <div class="brand">
-            <span class="logo">⚙️</span>
+            <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
             <div>
                 <h1>VLNRepuestos</h1>
-                <small>Alumnos: Valentino Carrazana & [Nombre Compañero]</small>
+                <small>Alumnos: Valentino Carrazana Falcone</small>
             </div>
         </div>
         <nav class="nav-links">
-            <button id="btn-theme" class="btn btn-secondary">☀️ Claro</button>
-            <a href="http://localhost:3000/login" class="btn btn-secondary">🔐 Admin</a>
+            <button id="btn-theme" class="btn btn-secondary">Modo Oscuro</button>
+            <a href="http://localhost:3000/login" class="btn btn-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="11" width="18" height="11" rx="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+                Admin
+            </a>
         </nav>
     </header>
 
     <main class="container">
         <section class="ticket-box">
-            <div style="text-align: center;">
-                <h2>⚙️ VLNRepuestos</h2>
-                <p style="color: var(--muted);">Comprobante de compra #<span id="t-id"></span></p>
+            <div style="text-align: center; border-bottom: 1px solid var(--border); padding-bottom: 0.75rem;">
+                <h2>VLNRepuestos</h2>
+                <p style="color: var(--muted); font-size: 0.85rem;">Comprobante de compra #<span id="t-id"></span></p>
             </div>
 
-            <div>
+            <div style="font-size: 0.9rem;">
                 <p><strong>Cliente:</strong> <span id="t-cliente"></span></p>
                 <p><strong>Fecha:</strong> <span id="t-fecha"></span></p>
             </div>
@@ -50,14 +57,21 @@
             <p class="ticket-total">Total: $<span id="t-total"></span></p>
 
             <div class="ticket-actions">
-                <button id="btn-pdf" class="btn btn-secondary">📄 Descargar PDF</button>
+                <button id="btn-pdf" class="btn btn-secondary">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                    Descargar PDF
+                </button>
                 <button id="btn-salir" class="btn btn-primary">Salir / Nueva Compra</button>
             </div>
         </section>
     </main>
 
     <footer class="footer">
-        <p>VLNRepuestos © 2026 · Programación III - UTN FRA · Valentino Carrazana & [Nombre Compañero]</p>
+        <p>VLNRepuestos © 2026 · Programación III - UTN FRA · Valentino Carrazana Falcone</p>
     </footer>
 
     <script src="js/common.js"></script>

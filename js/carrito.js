@@ -45,7 +45,7 @@ function renderCarrito() {
                 <button class="btn btn-secondary btn-minus">-</button>
                 <strong>${item.cantidad}</strong>
                 <button class="btn btn-secondary btn-plus">+</button>
-                <button class="btn btn-danger btn-delete">🗑️</button>
+                <button class="btn btn-danger btn-delete">Quitar</button>
             </div>
         `;
 

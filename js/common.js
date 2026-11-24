@@ -2,7 +2,8 @@ const API_URL = 'http://localhost:3000/api';
 
 // --- Manejo de Tema (Claro / Oscuro) ---
 function initTheme() {
-    const savedTheme = localStorage.getItem('vln_theme') || 'dark';
+    // Cambiá 'dark' por 'light' en initTheme():
+    const savedTheme = localStorage.getItem('vln_theme') || 'light';
     document.documentElement.setAttribute('data-theme', savedTheme);
     updateThemeButton(savedTheme);
 
@@ -18,10 +19,11 @@ function initTheme() {
     }
 }
 
+// Y en updateThemeButton(theme):
 function updateThemeButton(theme) {
     const btnTheme = document.getElementById('btn-theme');
     if (btnTheme) {
-        btnTheme.textContent = theme === 'dark' ? '☀️ Claro' : '🌙 Oscuro';
+        btnTheme.textContent = theme === 'dark' ? 'Modo Claro' : 'Modo Oscuro';
     }
 }
 
